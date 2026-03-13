@@ -1,0 +1,7 @@
+flask
+flask-cors
+beautifulsoup4
+requests
+textblob
+newspaper3k
+lxml_html_clean
